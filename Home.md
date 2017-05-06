@@ -1,10 +1,10 @@
 Welcome to the ili9325_rpi wiki!
 
-It's possible to use this module as a FrameBuffer device of RaspberryPi.
+It's possible to use this module as a FrameBuffer device of RaspberryPi/orangePi.   
 
 Wirering   
 
-|TFT||Rpi|
+|TFT||Rpi/Opi|
 |:-:|:-:|:-:|
 |LCD_RST|--|Pin#7|
 |LCD_CS|--|Pin#3|
