@@ -1,6 +1,26 @@
 Welcome to the ili9325_rpi wiki!
 
-It's possible to use this module as a FrameBuffer device.
+It's possible to use this module as a RaspberryPi FrameBuffer device.
+
+Wirering   
+
+|TFT||Rpi/Opi|
+|:-:|:-:|:-:|
+|LCD_RST|--|Pin#7|
+|LCD_CS|--|Pin#3|
+|LCD_RS|--|Pin#5|
+|LCD_WR|--|Pin#24|
+|LCD_RD|--|Pin#26|
+|LCD_D0|--|Pin#29|
+|LCD_D1|--|Pin#31|
+|LCD_D2|--|Pin#33|
+|LCD_D3|--|Pin#35|
+|LCD_D4|--|Pin#37|
+|LCD_D5|--|Pin#32|
+|LCD_D6|--|Pin#36|
+|LCD_D7|--|Pin#38|
+|5V|--|5V|
+|GND|--|GND|
 
 ### Vertical writing of RaspberryPi   
 sudo modprobe fbtft_device name=flexpfb rotate=90 \
