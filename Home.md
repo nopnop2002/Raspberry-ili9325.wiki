@@ -80,7 +80,7 @@ sudo modprobe  flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=&#92;
 
 ---
 
-### Vertical writing for RPi         
+### Vertical writing for OPi         
 
 sudo modprobe fbtft_device name=flexpfb &#92;   
 gpios=reset:6,dc:11,wr:21,cs:12,db00:7,db01:8,db02:9,db03:10,db04:20,db05:200,db06:201,db07:198
