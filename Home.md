@@ -4,7 +4,7 @@ It's possible to use this module as a RaspberryPi FrameBuffer device.
 
 Wirering   
 
-|TFT||Rpi/Opi|
+|TFT||Rpi|
 |:-:|:-:|:-:|
 |LCD_RST|--|Pin#7|
 |LCD_CS|--|Pin#3|
@@ -22,7 +22,7 @@ Wirering
 |5V|--|5V|
 |GND|--|GND|
 
-### Vertical writing of RaspberryPi   
+### Vertical writing      
 sudo modprobe fbtft_device name=flexpfb rotate=90 \
 gpios=reset:4,dc:3,wr:8,cs:2,db00:5,db01:6,db02:13,db03:19,db04:26,db05:12,db06:16,db07:20
 
@@ -48,8 +48,7 @@ sudo modprobe  flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=\
 -1,0x0085,0x0000,-1,0x0090,0x0010,-1,0x0092,0x0600,\
 -1,0x0007,0x0133,-3
 
-### Horizontal writing of RaspberryPi   
-
+### Horizontal writing      
 
 sudo modprobe fbtft_device name=flexpfb rotate=90 \
 gpios=reset:4,dc:3,wr:8,cs:2,db00:5,db01:6,db02:13,db03:19,db04:26,db05:12,db06:16,db07:20
