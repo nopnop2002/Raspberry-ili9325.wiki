@@ -23,13 +23,15 @@ Wirering
 |GND|--|GND|
 
 ### Vertical writing      
-sudo modprobe fbtft_device name=flexpfb rotate=90 \
+
+sudo modprobe fbtft_device name=flexpfb \
 gpios=reset:4,dc:3,wr:8,cs:2,db00:5,db01:6,db02:13,db03:19,db04:26,db05:12,db06:16,db07:20
 
 
-sudo modprobe  flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=\
+
+sudo modprobe flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=\
 -1,0x00E3,0x3008,-1,0x00E7,0x0012,-1,0x00EF,0x1231,\
--1,0x0001,0x0100,-1,0x0002,0x0700,-1,0x0003,0x1018,\
+-1,0x0001,0x0100,-1,0x0002,0x0700,-1,0x0003,0x1030,\
 -1,0x0004,0x0000,-1,0x0008,0x0207,-1,0x0009,0x0000,\
 -1,0x000A,0x0000,-1,0x000C,0x0000,-1,0x000D,0x0000,\
 -1,0x000F,0x0000,-1,0x0010,0x0000,-1,0x0011,0x0007,\
