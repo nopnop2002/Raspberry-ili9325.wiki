@@ -2,7 +2,7 @@ Welcome to the ili9325_rpi wiki!
 
 It's possible to use this module as a FrameBuffer device.
 
-Vertical writing of RaspberryPi
+### Vertical writing of RaspberryPi   
 sudo modprobe fbtft_device name=flexpfb rotate=90 \
 gpios=reset:4,dc:3,wr:8,cs:2,db00:5,db01:6,db02:13,db03:19,db04:26,db05:12,db06:16,db07:20
 
