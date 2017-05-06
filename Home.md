@@ -22,12 +22,12 @@ Wirering
 |5V|--|5V|
 |GND|--|GND|
 
+---
+
 ### Vertical writing for RPi         
 
 sudo modprobe fbtft_device name=flexpfb &#92;
 gpios=reset:4,dc:3,wr:7,cs:2,db00:5,db01:6,db02:13,db03:19,db04:26,db05:12,db06:16,db07:20
-
-
 
 sudo modprobe flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=&#92;   
 -1,0x00E3,0x3008,-1,0x00E7,0x0012,-1,0x00EF,0x1231,&#92;   
