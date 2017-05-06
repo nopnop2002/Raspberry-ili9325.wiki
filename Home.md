@@ -80,29 +80,7 @@ sudo modprobe  flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=&#92;
 
 ---
 
-It's possible to use this module as a FrameBuffer device of OrangePi.
-
-Wirering   
-
-|TFT||Opi|
-|:-:|:-:|:-:|
-|LCD_RST|--|Pin#7|
-|LCD_CS|--|Pin#3|
-|LCD_RS|--|Pin#5|
-|LCD_WR|--|Pin#26|
-|LCD_RD|--|Pin#28|
-|LCD_D0|--|Pin#29|
-|LCD_D1|--|Pin#31|
-|LCD_D2|--|Pin#33|
-|LCD_D3|--|Pin#35|
-|LCD_D4|--|Pin#37|
-|LCD_D5|--|Pin#32|
-|LCD_D6|--|Pin#36|
-|LCD_D7|--|Pin#38|
-|5V|--|5V|
-|GND|--|GND|
-
-### Vertical writing      
+### Vertical writing for RPi         
 
 sudo modprobe fbtft_device name=flexpfb &#92;   
 gpios=reset:6,dc:11,wr:21,cs:12,db00:7,db01:8,db02:9,db03:10,db04:20,db05:200,db06:201,db07:198
@@ -129,7 +107,9 @@ sudo modprobe flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=&#92;
 -1,0x0085,0x0000,-1,0x0090,0x0010,-1,0x0092,0x0600,&#92;   
 -1,0x0007,0x0133,-3   
 
-### Horizontal writing      
+---
+
+### Horizontal writing for OPi         
 
 sudo modprobe fbtft_device name=flexpfb rotate=90 &#92;   
 gpios=reset:6,dc:11,wr:21,cs:12,db00:7,db01:8,db02:9,db03:10,db04:20,db05:200,db06:201,db07:198
