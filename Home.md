@@ -1,6 +1,6 @@
 Welcome to the ili9325_rpi wiki!
 
-It's possible to use this module as a RaspberryPi FrameBuffer device.
+It's possible to use this module as a FrameBuffer device of RaspberryPi.
 
 Wirering   
 
