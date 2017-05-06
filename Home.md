@@ -24,7 +24,7 @@ Wirering
 
 ### Vertical writing      
 
-sudo modprobe fbtft_device name=flexpfb \
+sudo modprobe fbtft_device name=flexpfb &#92;
 gpios=reset:4,dc:3,wr:8,cs:2,db00:5,db01:6,db02:13,db03:19,db04:26,db05:12,db06:16,db07:20
 
 
