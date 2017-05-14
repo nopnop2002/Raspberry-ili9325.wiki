@@ -25,7 +25,7 @@ Wirering
 ---
 
 **ILI9325**   
-https://github.com/nopnop2002/ili9325_rpi/wiki/ILI9325
+https://github.com/nopnop2002/ili9325_rpi/wiki/Setting-of-FrameBuffer-by-ILI9325
 
 **ILI9341**   
 https://github.com/nopnop2002/ili9325_rpi/wiki/ILI9341
