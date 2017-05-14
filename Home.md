@@ -29,3 +29,6 @@ https://github.com/nopnop2002/ili9325_rpi/wiki/ILI9325
 
 **ILI9341**   
 https://github.com/nopnop2002/ili9325_rpi/wiki/ILI9341
+
+**ILI9342**   
+https://github.com/nopnop2002/ili9325_rpi/wiki/ILI9342
