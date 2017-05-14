@@ -1,0 +1,1 @@
+It's possible to use this module as a FrameBuffer device of RaspberryPi/OrangePi.
