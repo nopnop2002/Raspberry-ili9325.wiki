@@ -24,5 +24,5 @@ Wirering
 
 ---
 
-_ILI9325_   
+*ILI9325*   
 https://github.com/nopnop2002/ili9325_rpi/wiki/ILI9325
