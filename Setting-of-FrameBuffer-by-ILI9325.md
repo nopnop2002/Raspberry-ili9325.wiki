@@ -109,3 +109,4 @@ sudo modprobe  flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=&#92;
 -1,0x0085,0x0000,-1,0x0090,0x0010,-1,0x0092,0x0600,&#92;   
 -1,0x0007,0x0133,-3   
 
+![](https://cloud.githubusercontent.com/assets/6020549/24995032/3ee3292a-2068-11e7-9179-bf5a74ba2a38.JPG)
