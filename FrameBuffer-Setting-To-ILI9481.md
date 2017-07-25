@@ -42,3 +42,8 @@ sudo modprobe flexfb width=480 height=320 buswidth=8 init=&#92;
 -1,0x29,-2,20,&#92;   
 -3
 
+---
+
+OrangePi Lite TFT HAT + ILI9481
+
+![opi-tft-hat-8](https://user-images.githubusercontent.com/6020549/28571104-45a091b6-717c-11e7-880b-d4b50520f8e0.JPG)
