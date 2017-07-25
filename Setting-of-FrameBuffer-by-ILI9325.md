@@ -111,5 +111,7 @@ sudo modprobe  flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=&#92;
 
 ---
 
+Orange Po Lite TFT HAT + ILI9325
+
 ![opi-tft-hat-7](https://user-images.githubusercontent.com/6020549/28570560-a6652ab4-7179-11e7-9cd8-0cd0cdc2fa0c.JPG)
 
