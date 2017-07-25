@@ -38,5 +38,5 @@ https://github.com/nopnop2002/ili9325_rpi/wiki/Setting-of-FrameBuffer-by-ILI9341
 **ILI9342**   
 https://github.com/nopnop2002/ili9325_rpi/wiki/Setting-of-FrameBuffer-by-ILI9342
 
-**ILI9481**
+**ILI9481**   
 https://github.com/nopnop2002/ili9325_rpi/wiki/FrameBuffer-Setting-To-ILI9481
