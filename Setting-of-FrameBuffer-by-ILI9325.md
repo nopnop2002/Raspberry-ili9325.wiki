@@ -109,6 +109,7 @@ sudo modprobe  flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=&#92;
 -1,0x0085,0x0000,-1,0x0090,0x0010,-1,0x0092,0x0600,&#92;   
 -1,0x0007,0x0133,-3   
 
+---
 
 ![opi-tft-hat-7](https://user-images.githubusercontent.com/6020549/28570560-a6652ab4-7179-11e7-9cd8-0cd0cdc2fa0c.JPG)
 
