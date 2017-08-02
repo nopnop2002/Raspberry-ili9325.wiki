@@ -8,7 +8,7 @@ A reason isn't understood.
 sudo modprobe fbtft_device name=flexpfb &#92;   
 gpios=reset:6,dc:11,wr:21,cs:12,db00:7,db01:8,db02:9,db03:10,db04:20,db05:200,db06:201,db07:198
 
-sudo modprobe flexfb width=480 height=320 buswidth=8 init=&#92;   
+sudo modprobe flexfb width=your_tft_width height=your_tft_height buswidth=8 init=&#92;   
 -1,0x01,-2,5,&#92;   
 -1,0xD0,0x07,0x42,0x18,&#92;   
 -1,0xD1,0x00,0x07,0x18,&#92;   
@@ -29,7 +29,7 @@ sudo modprobe flexfb width=480 height=320 buswidth=8 init=&#92;
 sudo modprobe fbtft_device name=flexpfb rotate=90 &#92;   
 gpios=reset:6,dc:11,wr:21,cs:12,db00:7,db01:8,db02:9,db03:10,db04:20,db05:200,db06:201,db07:198
 
-sudo modprobe flexfb width=480 height=320 buswidth=8 init=&#92;   
+sudo modprobe flexfb width=your_tft_width height=your_tft_height buswidth=8 init=&#92;   
 -1,0x01,-2,5,&#92;   
 -1,0xD0,0x07,0x42,0x18,&#92;   
 -1,0xD1,0x00,0x07,0x18,&#92;   
