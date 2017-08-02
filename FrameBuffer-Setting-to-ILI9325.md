@@ -3,7 +3,7 @@
 sudo modprobe fbtft_device name=flexpfb &#92;
 gpios=reset:4,dc:3,wr:7,cs:2,db00:5,db01:6,db02:13,db03:19,db04:26,db05:12,db06:16,db07:20
 
-sudo modprobe flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=&#92;   
+sudo modprobe flexfb width=your_tft_width height=your_tft_height regwidth=16 setaddrwin=1 init=&#92;   
 -1,0x00E3,0x3008,-1,0x00E7,0x0012,-1,0x00EF,0x1231,&#92;   
 -1,0x0001,0x0100,-1,0x0002,0x0700,-1,0x0003,0x1030,&#92;   
 -1,0x0004,0x0000,-1,0x0008,0x0207,-1,0x0009,0x0000,&#92;   
@@ -31,7 +31,7 @@ sudo modprobe flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=&#92;
 sudo modprobe fbtft_device name=flexpfb rotate=90 &#92;   
 gpios=reset:4,dc:3,wr:7,cs:2,db00:5,db01:6,db02:13,db03:19,db04:26,db05:12,db06:16,db07:20
 
-sudo modprobe  flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=&#92;   
+sudo modprobe  flexfb width=your_tft_width height=your_tft_height regwidth=16 setaddrwin=1 init=&#92;   
 -1,0x00E3,0x3008,-1,0x00E7,0x0012,-1,0x00EF,0x1231,&#92;   
 -1,0x0001,0x0100,-1,0x0002,0x0700,-1,0x0003,0x1018,&#92;   
 -1,0x0004,0x0000,-1,0x0008,0x0207,-1,0x0009,0x0000,&#92;   
@@ -60,7 +60,7 @@ sudo modprobe fbtft_device name=flexpfb &#92;
 gpios=reset:6,dc:11,wr:21,cs:12,db00:7,db01:8,db02:9,db03:10,db04:20,db05:200,db06:201,db07:198
 
 
-sudo modprobe flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=&#92;   
+sudo modprobe flexfb width=your_tft_width height=your_tft_height regwidth=16 setaddrwin=1 init=&#92;   
 -1,0x00E3,0x3008,-1,0x00E7,0x0012,-1,0x00EF,0x1231,&#92;   
 -1,0x0001,0x0100,-1,0x0002,0x0700,-1,0x0003,0x1030,&#92;   
 -1,0x0004,0x0000,-1,0x0008,0x0207,-1,0x0009,0x0000,&#92;   
@@ -88,7 +88,7 @@ sudo modprobe flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=&#92;
 sudo modprobe fbtft_device name=flexpfb rotate=90 &#92;   
 gpios=reset:6,dc:11,wr:21,cs:12,db00:7,db01:8,db02:9,db03:10,db04:20,db05:200,db06:201,db07:198
 
-sudo modprobe  flexfb width=240 height=320 regwidth=16 setaddrwin=1 init=&#92;   
+sudo modprobe  flexfb width=your_tft_width height=your_tft_height regwidth=16 setaddrwin=1 init=&#92;   
 -1,0x00E3,0x3008,-1,0x00E7,0x0012,-1,0x00EF,0x1231,&#92;   
 -1,0x0001,0x0100,-1,0x0002,0x0700,-1,0x0003,0x1018,&#92;   
 -1,0x0004,0x0000,-1,0x0008,0x0207,-1,0x0009,0x0000,&#92;   
