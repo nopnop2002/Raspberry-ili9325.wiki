@@ -35,6 +35,6 @@ sudo modprobe flexfb width=your_tft_width height=your_tft_height buswidth=8 init
 
 ---
 
-OrangePi ZERO + TFT + ILI9342   
+OrangePi ZERO + TFT HAT + ILI9342   
 
 ![ili9342](https://user-images.githubusercontent.com/6020549/28993658-de4e0920-79f6-11e7-9809-1bca857cd715.JPG)
