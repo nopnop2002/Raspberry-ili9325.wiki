@@ -109,3 +109,6 @@ sudo modprobe  flexfb width=your_tft_width height=your_tft_height regwidth=16 se
 -1,0x0085,0x0000,-1,0x0090,0x0010,-1,0x0092,0x0600,&#92;   
 -1,0x0007,0x0133,-3   
 
+---
+
+![ili9325](https://user-images.githubusercontent.com/6020549/28993650-9ad023fe-79f6-11e7-8515-c04f8b6564bc.JPG)
