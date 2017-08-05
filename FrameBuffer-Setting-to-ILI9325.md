@@ -111,4 +111,6 @@ sudo modprobe  flexfb width=your_tft_width height=your_tft_height regwidth=16 se
 
 ---
 
+OrangePi ZERO + TFT HAT + ILI9325   
+
 ![ili9325](https://user-images.githubusercontent.com/6020549/28993650-9ad023fe-79f6-11e7-8515-c04f8b6564bc.JPG)
