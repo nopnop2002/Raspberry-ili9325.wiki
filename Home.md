@@ -1,6 +1,7 @@
 Welcome to the ili9325_rpi wiki!
 
-It's possible to use this module as a FrameBuffer device.   
+It's possible to use 8bit Parallel TFT module as a FrameBuffer device.   
+8bit Parallel TFT is usually known about as TFT shield for Arduino UNO.   
 I tested RaspberryPi and OrangePi.   
 
 Wirering   
