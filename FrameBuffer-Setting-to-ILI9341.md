@@ -1,5 +1,7 @@
 ![ILI9341-1](https://user-images.githubusercontent.com/6020549/70041607-d2c29500-1600-11ea-84c7-43836c3a9deb.JPG)
-![ILI9341-3](https://user-images.githubusercontent.com/6020549/70041612-d5bd8580-1600-11ea-954e-b33b6736624b.JPG)
+
+![ILI9341-2](https://user-images.githubusercontent.com/6020549/70041706-f8e83500-1600-11ea-98fd-84efea0348a4.JPG)
+
 
 ### Vertical writing for RPi         
 
