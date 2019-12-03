@@ -1,3 +1,5 @@
+![ILI9481-1](https://user-images.githubusercontent.com/6020549/70056114-432bdf00-161e-11ea-9daa-98ee3214a49e.JPG)
+
 ### Horizontal writing for RPi         
 
 	$ sudo modprobe flexfb width=480 height=320 buswidth=8 init=\
