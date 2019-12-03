@@ -2,7 +2,7 @@
 
 ![ILI9342-2](https://user-images.githubusercontent.com/6020549/70041814-292fd380-1601-11ea-98f3-562be7199987.JPG)
 
-### Vertical writing for RPi         
+### Horizontal writing for RPi         
 
 	$ sudo modprobe flexfb width=320 height=240 buswidth=8 init=\
 	-1,0x01,-2,5,\
@@ -42,7 +42,7 @@
 
 ---
 
-### Horizontal writing for RPi         
+### Vertical writing for RPi         
 
 	$ sudo modprobe flexfb width=320 height=240 buswidth=8 init=\
 	-1,0x01,-2,5,\
@@ -82,7 +82,7 @@
 
 ---
 
-### Vertical writing for OPi         
+### Horizontal writing for OPi         
 
 	$ sudo modprobe flexfb width=320 height=240 buswidth=8 init=\
 	-1,0x01,-2,5,\
@@ -124,7 +124,7 @@
 
 ---
 
-### Horizontal writing for OPi         
+### Vertical writing for OPi         
 
 	$ sudo modprobe flexfb width=320 height=240 buswidth=8 init=\
 	-1,0x01,-2,5,\
