@@ -1,3 +1,6 @@
+![ILI9341-1](https://user-images.githubusercontent.com/6020549/70041607-d2c29500-1600-11ea-84c7-43836c3a9deb.JPG)
+![ILI9341-3](https://user-images.githubusercontent.com/6020549/70041612-d5bd8580-1600-11ea-954e-b33b6736624b.JPG)
+
 ### Vertical writing for RPi         
 
 	$ sudo modprobe flexfb width=320 height=240 buswidth=8 init=\
