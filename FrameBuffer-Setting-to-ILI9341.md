@@ -78,17 +78,42 @@
 
 ### Vertical writing for OPi         
 
-sudo modprobe fbtft_device name=flexpfb &#92;   
-gpios=reset:6,dc:11,wr:21,cs:12,db00:7,db01:8,db02:9,db03:10,db04:20,db05:200,db06:201,db07:198
+	$ sudo modprobe flexfb width=320 height=240 buswidth=8 init=\
+	-1,0x01,-2,5,\
+	-1,0x28,\
+	-1,0x36,0x38,\
+	-1,0x3A,0x55,\
+	-1,0x11,-2,100,\
+	-1,0x29,-2,20,\
+	-3
+
+	$ sudo modprobe fbtft_device name=flexpfb \
+	gpios=reset:6,dc:11,wr:21,cs:12,db00:7,db01:8,db02:9,db03:10,db04:20,db05:200,db06:201,db07:198
 
 
-sudo modprobe flexfb width=your_tft_width height=your_tft_height buswidth=8 init=&#92;   
--1,0x28,-2,20,&#92;   
--1,0x36,0x38,&#92;   
--1,0x3A,0x55,&#92;   
--1,0x11,-2,120,&#92;   
--1,0x29,-2,20,&#92;   
--3
+	$ fbset -i -fb /dev/fb2
+
+	mode "320x240"
+	    geometry 320 240 320 240 16
+	    timings 0 0 0 0 0 0 0
+	    nonstd 1
+	    rgba 5/11,6/5,5/0,0/0
+	endmode
+
+	Frame buffer device information:
+	    Name        : flexfb
+	    Address     : 0
+	    Size        : 153600
+	    Type        : PACKED PIXELS
+	    Visual      : TRUECOLOR
+	    XPanStep    : 0
+	    YPanStep    : 0
+	    YWrapStep   : 0
+	    LineLength  : 640
+	    Accelerator : No
+
+	$ con2fbmap 1 2
+
 
 ---
 
