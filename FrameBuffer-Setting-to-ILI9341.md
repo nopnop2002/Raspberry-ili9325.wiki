@@ -35,6 +35,10 @@
 
 	$ con2fbmap 1 1
 
+### Horizontal writing for RPi         
+
+---
+
 ### Vertical writing for OPi         
 
 sudo modprobe fbtft_device name=flexpfb &#92;   
