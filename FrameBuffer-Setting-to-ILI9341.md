@@ -1,4 +1,4 @@
-### for RPi         
+### Vertical writing for RPi         
 
 	$ sudo modprobe flexfb width=320 height=240 buswidth=8 init=\
 	-1,0x01,-2,5,\
