@@ -164,6 +164,34 @@
 
 ---
 
+### Rotate Horizontal writing 180 degrees
+
+	$ sudo modprobe flexfb width=320 height=240 buswidth=8 init=\
+	-1,0x01,-2,5,\
+	-1,0x28,\
+	-1,0x36,0xC8,\
+	-1,0x3A,0x55,\
+	-1,0x21,\
+	-1,0x11,-2,100,\
+	-1,0x29,-2,20,\
+	-3
+
+---
+
+### Rotate Vertical writing 180 degrees
+
+	$ sudo modprobe flexfb width=320 height=240 buswidth=8 init=\
+	-1,0x01,-2,5,\
+	-1,0x28,\
+	-1,0x36,0xA8,\
+	-1,0x3A,0x55,\
+	-1,0x21,\
+	-1,0x11,-2,100,\
+	-1,0x29,-2,20,\
+	-3
+
+---
+
 OrangePi ZERO + TFT HAT + ILI9342   
 
 ![ili9342](https://user-images.githubusercontent.com/6020549/28993658-de4e0920-79f6-11e7-9809-1bca857cd715.JPG)
